@@ -201,6 +201,19 @@
       "genres": [
         "Comédie"
       ]
+    },
+    {
+      "id": "tt0174379",
+      "type": "series",
+      "name": "Blague à Part",
+      "poster": "https://images.metahub.space/poster/medium/tt0174379/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0174379/img",
+      "description": "Rôle : Maxwell. Le quotidien de Nicolas, comique plutôt raté, et de ses amis : Carole la nunuche de service, Mike le dragueur invétéré et Robert le cas désespéré...",
+      "releaseInfo": "1998",
+      "genres": [
+        "Comédie"
+      ]
     }
   ]
 }
