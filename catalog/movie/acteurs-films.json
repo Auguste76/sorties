@@ -1,6 +1,45 @@
 {
   "metas": [
     {
+      "id": "tt37267166",
+      "type": "movie",
+      "name": "Quasimodo, l'âme de Paris",
+      "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt37267166/img",
+      "description": "Rôle : Quasimodo. Alors que le choléra menace de ravager Paris en 1830, un tailleur de pierres bossu que l’on prend pour un monstre pourrait être la clé du remède et devient la cible de la police.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drame"
+      ]
+    },
+    {
+      "id": "tt41802342",
+      "type": "movie",
+      "name": "Un bon petit soldat",
+      "poster": "https://images.metahub.space/poster/medium/tt41802342/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt41802342/img",
+      "description": "Rôle : Arnaud Boronat. Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entrepr…",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drame"
+      ]
+    },
+    {
+      "id": "tt38970702",
+      "type": "movie",
+      "name": "Demain, je tombe amoureux",
+      "poster": "https://images.metahub.space/poster/medium/tt38970702/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt38970702/img",
+      "description": "Rôle : Émile. Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comédie"
+      ]
+    },
+    {
       "id": "tt37740990",
       "type": "movie",
       "name": "Le fantôme de l'opéra",
@@ -155,7 +194,7 @@
     {
       "id": "tt32359586",
       "type": "movie",
-      "name": "L’inconnue",
+      "name": "L'Inconnue",
       "poster": "https://images.metahub.space/poster/medium/tt32359586/img",
       "posterShape": "poster",
       "background": "https://images.metahub.space/background/medium/tt32359586/img",
@@ -796,47 +835,6 @@
       "releaseInfo": "2025",
       "genres": [
         "Comédie"
-      ]
-    },
-    {
-      "id": "tt32365122",
-      "type": "movie",
-      "name": "Le Dernier souffle",
-      "poster": "https://images.metahub.space/poster/medium/tt32365122/img",
-      "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt32365122/img",
-      "description": "Rôle : Augustin Masset. Dans un dialogue amical et passionné, le docteur Augustin Masset et l’écrivain Fabrice Toussaint se confrontent pour l’un à la fin de vie de ses patients et pour l’autre à sa propre fatalité.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Drame"
-      ]
-    },
-    {
-      "id": "tt28601337",
-      "type": "movie",
-      "name": "Jouer avec le feu",
-      "poster": "https://images.metahub.space/poster/medium/tt28601337/img",
-      "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt28601337/img",
-      "description": "Rôle : Pierre. Pierre élève seul ses deux fils. Louis, le cadet, réussit ses études et avance facilement dans la vie. Fus, l’aîné, part à la dérive.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Drame"
-      ]
-    },
-    {
-      "id": "tt32138452",
-      "type": "movie",
-      "name": "Ad Vitam",
-      "poster": "https://images.metahub.space/poster/medium/tt32138452/img",
-      "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt32138452/img",
-      "description": "Rôle : Franck Lazareff. Après avoir échappé à une tentative de meurtre, Franck Lazarev doit retrouver sa femme Leo kidnappée par un mystérieux groupe d'hommes armés.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Action",
-        "Policier",
-        "Drame"
       ]
     }
   ]

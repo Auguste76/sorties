@@ -3,11 +3,16 @@
     "id": "acteur:vincent-cassel",
     "type": "movie",
     "name": "Vincent Cassel",
-    "poster": "https://image.tmdb.org/t/p/w500/KxzpJXyzVnqfouInWLypAND0gL.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/ivUQfhn5olOmR5hthN8C8GThBV4.jpg",
     "posterShape": "poster",
-    "background": "https://image.tmdb.org/t/p/w500/KxzpJXyzVnqfouInWLypAND0gL.jpg",
-    "description": "Né(e) le 1966-11-23 à Paris, France\n\nVincent Cassel, né Vincent Crochon le 23 novembre 1966 à Paris, est un acteur, réalisateur et producteur français.\n\nEn 1995, il acquiert une renommée internationale pour son rôle dans La Haine de Matthieu Kassovitz, qui lui permet d'être doublement nommé aux César dans les catégories «Meilleur acteur» et «Meilleur espoir masculin».\n\nFilms : Sacrifice (2026) · Histoires parallèles (2026) · Les Linceuls (2025) · Banger (2025) · Saint-Ex (2024) · Damaged (2024) · Les Trois Mousquetaires : Milady (2023) · Les Trois Mousquetaires : D'Artagnan (2023) · Astérix & Obélix : L'Empire du Milieu (2023) · Cousteau : De l'homme à la légende (2021) · Les méchants (2021) · Le bonheur des uns... (2020) · Underwater (2020) · Hors normes (2019) · L'Empereur de Paris (2018)\n\nSéries : Fiasco (2024) · Liaison (2023) · Westworld (2016) · Platane (2011) · Les Grandes Migrations (2010) · Alice Nevers, le juge est une femme (2002) · Lascars (1998)",
+    "background": "https://image.tmdb.org/t/p/w500/ivUQfhn5olOmR5hthN8C8GThBV4.jpg",
+    "description": "Né(e) le 1966-11-23 à Paris, France\n\nVincent Cassel, né Vincent Crochon le 23 novembre 1966 à Paris, est un acteur, réalisateur et producteur français.\n\nEn 1995, il acquiert une renommée internationale pour son rôle dans La Haine de Matthieu Kassovitz, qui lui permet d'être doublement nommé aux César dans les catégories «Meilleur acteur» et «Meilleur espoir masculin».\n\nFilms : Quasimodo, l'âme de Paris (2026) · Sacrifice (2026) · Histoires parallèles (2026) · Les Linceuls (2025) · Banger (2025) · Saint-Ex (2024) · Damaged (2024) · Les Trois Mousquetaires : Milady (2023) · Les Trois Mousquetaires : D'Artagnan (2023) · Astérix & Obélix : L'Empire du Milieu (2023) · Cousteau : De l'homme à la légende (2021) · Les méchants (2021) · Le bonheur des uns... (2020) · Underwater (2020) · Hors normes (2019)\n\nSéries : Fiasco (2024) · Liaison (2023) · Westworld (2016) · Platane (2011) · Les Grandes Migrations (2010) · Alice Nevers, le juge est une femme (2002) · Lascars (1998)",
     "links": [
+      {
+        "name": "Quasimodo, l'âme de Paris",
+        "category": "Filmographie",
+        "url": "stremio:///detail/movie/tt37267166"
+      },
       {
         "name": "Sacrifice",
         "category": "Filmographie",
@@ -77,11 +82,6 @@
         "name": "Hors normes",
         "category": "Filmographie",
         "url": "stremio:///detail/movie/tt8655470"
-      },
-      {
-        "name": "L'Empereur de Paris",
-        "category": "Filmographie",
-        "url": "stremio:///detail/movie/tt7025976"
       },
       {
         "name": "Fiasco",

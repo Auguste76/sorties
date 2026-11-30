@@ -6,7 +6,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/n4hjy7VFVgzRx5WVsElv4AKdotB.jpg",
     "posterShape": "poster",
     "background": "https://image.tmdb.org/t/p/w500/n4hjy7VFVgzRx5WVsElv4AKdotB.jpg",
-    "description": "Né(e) le 1964-03-27 à Sidi Bel Abbes, Algeria\n\nKad Merad, de son vrai nom Kadour Merad, est un comédien, humoriste et réalisateur franco-algérien, né le 27 mars 1964 à Sidi Bel Abbès en Algérie et ayant passé la majorité de son enfance à Balbigny (Loire) avant de déménager à dix ans à Ris-Orangis (Essonne).\n\nFilms : Fausse note (2026) · Les Héros du Louvre (2026) · Permis de détruire (2026) · Une Famille De Bâtards (2026) · Papamobile (2025) · 100 Millions ! (2025) · Lune de miel avec ma mère (2025) · Le Dernier souffle (2025) · Les Boules de Noël (2024) · Finalement (2024) · Le Larbin (2024) · Les Enfoirés 2024 - On a 35 ans ! (2024) · La Vie pour de vrai (2023) · Les Enfoirés 2023 - Enfoirés un jour, toujours (2023) · Citoyen d'honneur (2022)\n\nSéries : Belphégor (2025) · Terminal (2024) · Anthracite (2024) · La Fièvre (2024) · Pamela Rose, la série (2023) · Le Flambeau, les aventuriers de Chupacabra (2022) · Oussekine (2022) · Un homme d'honneur (2021)",
+    "description": "Né(e) le 1964-03-27 à Sidi Bel Abbes, Algeria\n\nKad Merad, de son vrai nom Kadour Merad, est un comédien, humoriste et réalisateur franco-algérien, né le 27 mars 1964 à Sidi Bel Abbès en Algérie et ayant passé la majorité de son enfance à Balbigny (Loire) avant de déménager à dix ans à Ris-Orangis (Essonne).\n\nFilms : Fausse note (2026) · Les Héros du Louvre (2026) · Permis de détruire (2026) · Une Famille De Bâtards (2026) · Papamobile (2025) · 100 Millions ! (2025) · Lune de miel avec ma mère (2025) · Le Dernier souffle (2025) · Les Boules de Noël (2024) · Finalement (2024) · Le Larbin (2024) · Les Enfoirés 2024 - On a 35 ans ! (2024) · La Vie pour de vrai (2023) · Les Enfoirés 2023 - Enfoirés un jour, toujours (2023) · Citoyen d'honneur (2022)\n\nSéries : La Comtesse de Monte-Cristo (2026) · Belphégor (2025) · Terminal (2024) · Anthracite (2024) · La Fièvre (2024) · Pamela Rose, la série (2023) · Le Flambeau, les aventuriers de Chupacabra (2022) · Oussekine (2022)",
     "links": [
       {
         "name": "Fausse note",
@@ -84,6 +84,11 @@
         "url": "stremio:///detail/movie/tt21438594"
       },
       {
+        "name": "La Comtesse de Monte-Cristo",
+        "category": "Filmographie",
+        "url": "stremio:///detail/series/tt38688809"
+      },
+      {
         "name": "Belphégor",
         "category": "Filmographie",
         "url": "stremio:///detail/series/tt36220217"
@@ -117,11 +122,6 @@
         "name": "Oussekine",
         "category": "Filmographie",
         "url": "stremio:///detail/series/tt14066198"
-      },
-      {
-        "name": "Un homme d'honneur",
-        "category": "Filmographie",
-        "url": "stremio:///detail/series/tt13511622"
       }
     ],
     "videos": [
@@ -261,10 +261,19 @@
         "overview": "Rôle : Samir Amin. Samir Amin est un écrivain comblé, Prix Nobel de littérature, qui vit à Paris, loin de son pays natal, l'Algérie. Il refuse systématiquement toutes les invitations qui lui sont faites."
       },
       {
+        "id": "tt38688809",
+        "title": "La Comtesse de Monte-Cristo (2026)",
+        "season": 1,
+        "episode": 16,
+        "released": "2026-01-01T00:00:00.000Z",
+        "thumbnail": "https://images.metahub.space/poster/medium/tt38688809/img",
+        "overview": "Rôle : Gérard de Villefort. Marseille, 1815. Mercédès Herrera est prête à tout pour l’homme qu’elle aime, Edmond Dantès, un marin promis à un avenir brillant. Mais leur bonheur est cruellement brisé par une trahison impitoyable."
+      },
+      {
         "id": "tt36220217",
         "title": "Belphégor (2025)",
         "season": 1,
-        "episode": 16,
+        "episode": 17,
         "released": "2025-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt36220217/img",
         "overview": "Rôle : Charles Moreau. Hafsa, une talentueuse restauratrice d’art fraîchement embauchée au Louvre, plonge en plein chaos lorsqu’elle tombe nez à nez avec un masque millénaire du dieu de l’orage « Belphégor »."
@@ -273,7 +282,7 @@
         "id": "tt31712029",
         "title": "Terminal (2024)",
         "season": 1,
-        "episode": 17,
+        "episode": 18,
         "released": "2024-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt31712029/img",
         "overview": "Rôle : Sylvain Cresson. Jack, commandant de bord pilotant aussi mal sa vie personnelle que son avion, et Charlie sa co-pilote, reléguée d’une compagnie prestigieuse à Flywingz, sont obligés de collaborer."
@@ -282,7 +291,7 @@
         "id": "tt31609000",
         "title": "Anthracite (2024)",
         "season": 1,
-        "episode": 18,
+        "episode": 19,
         "released": "2024-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt31609000/img",
         "overview": "Rôle : Claude Chevallier. Une vieille affaire refait surface quand un journaliste disparaît, menant sa fille, détective amatrice du Web, dans une ville de montagne hantée par le secret, la mort et une secte."
@@ -291,7 +300,7 @@
         "id": "tt22813264",
         "title": "La Fièvre (2024)",
         "season": 1,
-        "episode": 19,
+        "episode": 20,
         "released": "2024-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt22813264/img",
         "overview": "Rôle : Philippe Rickwaert. Comme à chaque fin de saison de la Ligue 1, la grande famille du foot français fête ses héros : sourires, selfies, récompenses – c’est la soirée des Trophées UNFP."
@@ -300,7 +309,7 @@
         "id": "tt30142998",
         "title": "Pamela Rose, la série (2023)",
         "season": 1,
-        "episode": 20,
+        "episode": 21,
         "released": "2023-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt30142998/img",
         "overview": "Rôle : Richard Bullit. Pour échapper à une sanction de la commission de discipline du FBI, les agents Richard Bullit et Douglas Riper retournent sur le terrain."
@@ -309,7 +318,7 @@
         "id": "tt20723358",
         "title": "Le Flambeau, les aventuriers de Chupacabra (2022)",
         "season": 1,
-        "episode": 21,
+        "episode": 22,
         "released": "2022-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt20723358/img",
         "overview": "Rôle : Patrice. Au revoir la villa et bonjour Chupacabra. Après LA FLAMME, Marc et 15 autres candidats vont devoir s’affronter et survivre sur une île déserte."
@@ -318,19 +327,10 @@
         "id": "tt14066198",
         "title": "Oussekine (2022)",
         "season": 1,
-        "episode": 22,
+        "episode": 23,
         "released": "2022-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt14066198/img",
         "overview": "Rôle : Maitre Georges Kiejman. Oussekine se penche sur les terribles événements du 5 décembre 1986 qui ont conduit à la mort de Malik Oussekine, auxquels jamais aucune série n’a été consacrée."
-      },
-      {
-        "id": "tt13511622",
-        "title": "Un homme d'honneur (2021)",
-        "season": 1,
-        "episode": 23,
-        "released": "2021-01-01T00:00:00.000Z",
-        "thumbnail": "https://images.metahub.space/poster/medium/tt13511622/img",
-        "overview": "Rôle : Richard Altman. Richard Altman, juge droit et respecté, voit sa vie basculer lorsque son fils Lucas commet un délit de fuite en laissant un motard pour mort."
       }
     ]
   }

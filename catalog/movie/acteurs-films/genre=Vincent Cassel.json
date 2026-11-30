@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt37267166",
+      "type": "movie",
+      "name": "Quasimodo, l'âme de Paris",
+      "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt37267166/img",
+      "description": "Rôle : Quasimodo. Alors que le choléra menace de ravager Paris en 1830, un tailleur de pierres bossu que l’on prend pour un monstre pourrait être la clé du remède et devient la cible de la police.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drame"
+      ]
+    },
+    {
       "id": "tt32268992",
       "type": "movie",
       "name": "Sacrifice",
@@ -186,8 +199,6 @@
       "description": "Rôle : Captain Lucien. Une équipe scientifique sous-marine fait face à un tremblement de terre. Sous l'eau, ils vont devoir essayer de survivre.",
       "releaseInfo": "2020",
       "genres": [
-        "Action",
-        "Aventure",
         "Horreur",
         "Science-fiction"
       ]
@@ -548,22 +559,6 @@
       "posterShape": "poster",
       "background": "https://images.metahub.space/background/medium/tt0411272/img",
       "description": "Rôle : Jacques Mesrine. Les spectaculaires actions criminelles de Jacques Mesrine que les médias introniseront «Ennemi public n°1» et que toutes les polices de France traqueront sans répit jusqu'à sa mort.",
-      "releaseInfo": "2008",
-      "genres": [
-        "Action",
-        "Policier",
-        "Drame",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt1259014",
-      "type": "movie",
-      "name": "Mesrine : L'Instinct de mort",
-      "poster": "https://images.metahub.space/poster/medium/tt1259014/img",
-      "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt1259014/img",
-      "description": "Rôle : Jacques Mesrine. De retour de la guerre d'Algérie, Jacques Mesrine refuse le travail que lui propose son père. Avec un ami d'enfance, il commence sa carrière de voyou auprès de Guido, le parrain local.",
       "releaseInfo": "2008",
       "genres": [
         "Action",

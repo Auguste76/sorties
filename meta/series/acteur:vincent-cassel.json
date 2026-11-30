@@ -3,11 +3,16 @@
     "id": "acteur:vincent-cassel",
     "type": "series",
     "name": "Vincent Cassel",
-    "poster": "https://image.tmdb.org/t/p/w500/KxzpJXyzVnqfouInWLypAND0gL.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/ivUQfhn5olOmR5hthN8C8GThBV4.jpg",
     "posterShape": "poster",
-    "background": "https://image.tmdb.org/t/p/w500/KxzpJXyzVnqfouInWLypAND0gL.jpg",
-    "description": "Né(e) le 1966-11-23 à Paris, France\n\nVincent Cassel, né Vincent Crochon le 23 novembre 1966 à Paris, est un acteur, réalisateur et producteur français.\n\nEn 1995, il acquiert une renommée internationale pour son rôle dans La Haine de Matthieu Kassovitz, qui lui permet d'être doublement nommé aux César dans les catégories «Meilleur acteur» et «Meilleur espoir masculin».\n\nFilms : Sacrifice (2026) · Histoires parallèles (2026) · Les Linceuls (2025) · Banger (2025) · Saint-Ex (2024) · Damaged (2024) · Les Trois Mousquetaires : Milady (2023) · Les Trois Mousquetaires : D'Artagnan (2023) · Astérix & Obélix : L'Empire du Milieu (2023) · Cousteau : De l'homme à la légende (2021) · Les méchants (2021) · Le bonheur des uns... (2020) · Underwater (2020) · Hors normes (2019) · L'Empereur de Paris (2018)\n\nSéries : Fiasco (2024) · Liaison (2023) · Westworld (2016) · Platane (2011) · Les Grandes Migrations (2010) · Alice Nevers, le juge est une femme (2002) · Lascars (1998)",
+    "background": "https://image.tmdb.org/t/p/w500/ivUQfhn5olOmR5hthN8C8GThBV4.jpg",
+    "description": "Né(e) le 1966-11-23 à Paris, France\n\nVincent Cassel, né Vincent Crochon le 23 novembre 1966 à Paris, est un acteur, réalisateur et producteur français.\n\nEn 1995, il acquiert une renommée internationale pour son rôle dans La Haine de Matthieu Kassovitz, qui lui permet d'être doublement nommé aux César dans les catégories «Meilleur acteur» et «Meilleur espoir masculin».\n\nFilms : Quasimodo, l'âme de Paris (2026) · Sacrifice (2026) · Histoires parallèles (2026) · Les Linceuls (2025) · Banger (2025) · Saint-Ex (2024) · Damaged (2024) · Les Trois Mousquetaires : Milady (2023) · Les Trois Mousquetaires : D'Artagnan (2023) · Astérix & Obélix : L'Empire du Milieu (2023) · Cousteau : De l'homme à la légende (2021) · Les méchants (2021) · Le bonheur des uns... (2020) · Underwater (2020) · Hors normes (2019)\n\nSéries : Fiasco (2024) · Liaison (2023) · Westworld (2016) · Platane (2011) · Les Grandes Migrations (2010) · Alice Nevers, le juge est une femme (2002) · Lascars (1998)",
     "links": [
+      {
+        "name": "Quasimodo, l'âme de Paris",
+        "category": "Filmographie",
+        "url": "stremio:///detail/movie/tt37267166"
+      },
       {
         "name": "Sacrifice",
         "category": "Filmographie",
@@ -79,11 +84,6 @@
         "url": "stremio:///detail/movie/tt8655470"
       },
       {
-        "name": "L'Empereur de Paris",
-        "category": "Filmographie",
-        "url": "stremio:///detail/movie/tt7025976"
-      },
-      {
         "name": "Fiasco",
         "category": "Filmographie",
         "url": "stremio:///detail/series/tt27415863"
@@ -121,10 +121,19 @@
     ],
     "videos": [
       {
+        "id": "tt37267166",
+        "title": "Quasimodo, l'âme de Paris (2026)",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-01-01T00:00:00.000Z",
+        "thumbnail": "https://images.metahub.space/poster/medium/tt37267166/img",
+        "overview": "Rôle : Quasimodo. Alors que le choléra menace de ravager Paris en 1830, un tailleur de pierres bossu que l’on prend pour un monstre pourrait être la clé du remède et devient la cible de la police."
+      },
+      {
         "id": "tt32268992",
         "title": "Sacrifice (2026)",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "released": "2026-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt32268992/img",
         "overview": "Rôle : Ben Bracken. Un gala de charité est interrompu par l'attaque d'un violent groupe de radicaux lancés dans une mystérieuse quête pour accomplir une prophétie."
@@ -133,7 +142,7 @@
         "id": "tt36646880",
         "title": "Histoires parallèles (2026)",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "released": "2026-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt36646880/img",
         "overview": "Rôle : Pierre / Nicolas. En quête d’inspiration pour son nouveau roman, Sylvie espionne ses voisins dans l’immeuble d’en face."
@@ -142,7 +151,7 @@
         "id": "tt20212786",
         "title": "Les Linceuls (2025)",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "released": "2025-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt20212786/img",
         "overview": "Rôle : Karsh Relikh. Karsh, 50 ans, est un homme d’affaires renommé. Inconsolable depuis le décès de son épouse, il invente un système révolutionnaire et controversé, GraveTech, qui permet aux vivants de se connecter à leurs chers disparus d…"
@@ -151,7 +160,7 @@
         "id": "tt35434840",
         "title": "Banger (2025)",
         "season": 1,
-        "episode": 4,
+        "episode": 5,
         "released": "2025-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt35434840/img",
         "overview": "Rôle : Luis / Scorpex. Contacté par la DGSI, un DJ has-been accepte d'infiltrer une bande de voyous dans laquelle trempe son ennemi juré. Son plan : écarter son rival et revenir au sommet avec un banger."
@@ -160,7 +169,7 @@
         "id": "tt27156915",
         "title": "Saint-Ex (2024)",
         "season": 1,
-        "episode": 5,
+        "episode": 6,
         "released": "2024-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt27156915/img",
         "overview": "Rôle : Henri Guillaumet. En 1930, Antoine de Saint-Exupéry est pilote de l’Aéropostale en Argentine. Quand Henri Guillaumet, son meilleur ami et le meilleur pilote, disparaît dans la Cordillère des Andes, Saint-Ex décide malgré tout de partir à…"
@@ -169,7 +178,7 @@
         "id": "tt27304026",
         "title": "Damaged (2024)",
         "season": 1,
-        "episode": 6,
+        "episode": 7,
         "released": "2024-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt27304026/img",
         "overview": "Rôle : Walker Bravo. Un détective de Chicago part enquêter en Écosse sur un tueur en série, a annoncé la presse américaine."
@@ -178,7 +187,7 @@
         "id": "tt12672620",
         "title": "Les Trois Mousquetaires : Milady (2023)",
         "season": 1,
-        "episode": 7,
+        "episode": 8,
         "released": "2023-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt12672620/img",
         "overview": "Rôle : Athos. Constance Bonacieux est enlevée sous les yeux de D'Artagnan. Dans une quête effrénée pour la sauver, le jeune mousquetaire est contraint de s'allier à la mystérieuse Milady de Winter."
@@ -187,7 +196,7 @@
         "id": "tt12672536",
         "title": "Les Trois Mousquetaires : D'Artagnan (2023)",
         "season": 1,
-        "episode": 8,
+        "episode": 9,
         "released": "2023-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt12672536/img",
         "overview": "Rôle : Athos. Du Louvre au Palais de Buckingham, des bas-fonds de Paris au siège de La Rochelle..."
@@ -196,7 +205,7 @@
         "id": "tt11210390",
         "title": "Astérix & Obélix : L'Empire du Milieu (2023)",
         "season": 1,
-        "episode": 9,
+        "episode": 10,
         "released": "2023-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt11210390/img",
         "overview": "Rôle : Jules César. Nous sommes en 50 avant J.C. L’Impératrice de Chine est emprisonnée suite à un coup d’État fomenté par Deng Tsin Quin, un prince félon."
@@ -205,7 +214,7 @@
         "id": "tt10334438",
         "title": "Cousteau : De l'homme à la légende (2021)",
         "season": 1,
-        "episode": 10,
+        "episode": 11,
         "released": "2021-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt10334438/img",
         "overview": "Rôle : (voice). Cousteau : De l'homme à la légende s’appuie sur plus d’une centaine d’heures d’enregistrements audio, d’interviews et de témoignages de ses collaborateurs et membres d’équipage."
@@ -214,7 +223,7 @@
         "id": "tt12594018",
         "title": "Les méchants (2021)",
         "season": 1,
-        "episode": 11,
+        "episode": 12,
         "released": "2021-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt12594018/img",
         "overview": "Rôle : Actor in Guillaume Kekchoz's new film. Après avoir volé une console de jeux vidéos à des migrants, Sébastien tente de la revendre à Patrick, un gentil.  Jusqu'ici, rien de bien méchant."
@@ -223,7 +232,7 @@
         "id": "tt10334410",
         "title": "Le bonheur des uns... (2020)",
         "season": 1,
-        "episode": 12,
+        "episode": 13,
         "released": "2020-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt10334410/img",
         "overview": "Rôle : Marc. Léa, Marc, Karine et Francis sont deux couples d’amis de longue date. Le mari macho, la copine un peu grande gueule, chacun occupe sa place dans le groupe."
@@ -232,7 +241,7 @@
         "id": "tt5774060",
         "title": "Underwater (2020)",
         "season": 1,
-        "episode": 13,
+        "episode": 14,
         "released": "2020-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt5774060/img",
         "overview": "Rôle : Captain Lucien. Une équipe scientifique sous-marine fait face à un tremblement de terre. Sous l'eau, ils vont devoir essayer de survivre."
@@ -241,19 +250,10 @@
         "id": "tt8655470",
         "title": "Hors normes (2019)",
         "season": 1,
-        "episode": 14,
+        "episode": 15,
         "released": "2019-01-01T00:00:00.000Z",
         "thumbnail": "https://images.metahub.space/poster/medium/tt8655470/img",
         "overview": "Rôle : Bruno Haroche. Bruno et Malik vivent depuis 20 ans dans un monde à part, celui des enfants et adolescents autistes."
-      },
-      {
-        "id": "tt7025976",
-        "title": "L'Empereur de Paris (2018)",
-        "season": 1,
-        "episode": 15,
-        "released": "2018-01-01T00:00:00.000Z",
-        "thumbnail": "https://images.metahub.space/poster/medium/tt7025976/img",
-        "overview": "Rôle : Vidocq. Sous le règne de Napoléon, François Vidocq, le seul homme à s'être échappé des plus grands bagnes du pays, est une légende des bas-fonds parisiens."
       },
       {
         "id": "tt27415863",

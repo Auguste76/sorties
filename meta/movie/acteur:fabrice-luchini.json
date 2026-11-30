@@ -6,8 +6,13 @@
     "poster": "https://image.tmdb.org/t/p/w500/krR5EUfM13UJwsB07ffzPU7FXYR.jpg",
     "posterShape": "poster",
     "background": "https://image.tmdb.org/t/p/w500/krR5EUfM13UJwsB07ffzPU7FXYR.jpg",
-    "description": "Né(e) le 1951-11-01 à Paris, France\n\nRobert Luchini, dit Fabrice Luchini, né le 1e rnovembre 1951 dans le 9e arrondissement de Paris, est un acteur français.  Nommé onze fois aux César, Fabrice Luchini est lauréat du César du meilleur acteur dans un second rôle en 1994 pour son rôle dans Tout ça… pour ça! de Claude Lelouch.\n\nRobert Luchini naît le 1er novembre 1951 dans le 9e arrondissement de Paris.\n\nFilms : Victor comme tout le monde (2026) · Natacha (presque) hôtesse de l'air (2025) · Le Secret de Khéops (2025) · Marcello Mio (2024) · L'Empire (2024) · La Petite (2023) · Mon crime (2023) · Un homme heureux (2023) · Le meilleur reste à venir (2019) · Jeanne (2019) · Les Trésors de Marcel Pagnol (2019) · Alice et le Maire (2019) · Le Mystère Henri Pick (2019) · L'Empereur de Paris (2018) · Un homme pressé (2018)\n\nSéries : Tapie (2023) · Fantômas (1980)",
+    "description": "Né(e) le 1951-11-01 à Paris, France\n\nRobert Luchini, dit Fabrice Luchini, né le 1e rnovembre 1951 dans le 9e arrondissement de Paris, est un acteur français.  Nommé onze fois aux César, Fabrice Luchini est lauréat du César du meilleur acteur dans un second rôle en 1994 pour son rôle dans Tout ça… pour ça! de Claude Lelouch.\n\nRobert Luchini naît le 1er novembre 1951 dans le 9e arrondissement de Paris.\n\nFilms : Demain, je tombe amoureux (2026) · Victor comme tout le monde (2026) · Natacha (presque) hôtesse de l'air (2025) · Le Secret de Khéops (2025) · Marcello Mio (2024) · L'Empire (2024) · La Petite (2023) · Mon crime (2023) · Un homme heureux (2023) · Le meilleur reste à venir (2019) · Jeanne (2019) · Les Trésors de Marcel Pagnol (2019) · Alice et le Maire (2019) · Le Mystère Henri Pick (2019) · L'Empereur de Paris (2018)\n\nSéries : Tapie (2023) · Fantômas (1980)",
     "links": [
+      {
+        "name": "Demain, je tombe amoureux",
+        "category": "Filmographie",
+        "url": "stremio:///detail/movie/tt38970702"
+      },
       {
         "name": "Victor comme tout le monde",
         "category": "Filmographie",
@@ -77,11 +82,6 @@
         "name": "L'Empereur de Paris",
         "category": "Filmographie",
         "url": "stremio:///detail/movie/tt7025976"
-      },
-      {
-        "name": "Un homme pressé",
-        "category": "Filmographie",
-        "url": "stremio:///detail/movie/tt6948326"
       },
       {
         "name": "Tapie",

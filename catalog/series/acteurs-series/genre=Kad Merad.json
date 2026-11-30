@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt38688809",
+      "type": "series",
+      "name": "La Comtesse de Monte-Cristo",
+      "poster": "https://images.metahub.space/poster/medium/tt38688809/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt38688809/img",
+      "description": "Rôle : Gérard de Villefort. Marseille, 1815. Mercédès Herrera est prête à tout pour l’homme qu’elle aime, Edmond Dantès, un marin promis à un avenir brillant. Mais leur bonheur est cruellement brisé par une trahison impitoyable.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drame"
+      ]
+    },
+    {
       "id": "tt36220217",
       "type": "series",
       "name": "Belphégor",

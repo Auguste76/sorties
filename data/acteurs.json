@@ -1,5 +1,5 @@
 {
- "majLe": "23/11/2026",
+ "majLe": "30/11/2026",
  "acteurs": [
   {
    "nom": "Omar Sy",
@@ -2042,12 +2042,26 @@
   {
    "nom": "Vincent Cassel",
    "tmdb": 1925,
-   "photo": "https://image.tmdb.org/t/p/w500/KxzpJXyzVnqfouInWLypAND0gL.jpg",
+   "photo": "https://image.tmdb.org/t/p/w500/ivUQfhn5olOmR5hthN8C8GThBV4.jpg",
    "sourcePhoto": "TMDB",
    "naissance": "1966-11-23",
    "lieu": "Paris, France",
    "bio": "Vincent Cassel, né Vincent Crochon le 23 novembre 1966 à Paris, est un acteur, réalisateur et producteur français.\n\nEn 1995, il acquiert une renommée internationale pour son rôle dans La Haine de Matthieu Kassovitz, qui lui permet d'être doublement nommé aux César dans les catégories «Meilleur acteur» et «Meilleur espoir masculin».",
    "films": [
+    {
+     "id": "tt37267166",
+     "type": "movie",
+     "name": "Quasimodo, l'âme de Paris",
+     "description": "Rôle : Quasimodo. Alors que le choléra menace de ravager Paris en 1830, un tailleur de pierres bossu que l’on prend pour un monstre pourrait être la clé du remède et devient la cible de la police.",
+     "year": "2026",
+     "famille": "drame",
+     "genres": [
+      "Drame"
+     ],
+     "date": "2026-11-27",
+     "role": "Quasimodo",
+     "tmdb": "https://www.themoviedb.org/movie/1480665?language=fr-FR"
+    },
     {
      "id": "tt32268992",
      "type": "movie",
@@ -2244,8 +2258,6 @@
      "year": "2020",
      "famille": "sf",
      "genres": [
-      "Action",
-      "Aventure",
       "Horreur",
       "Science-fiction"
      ],
@@ -2642,23 +2654,6 @@
      "date": "2008-11-19",
      "role": "Jacques Mesrine",
      "tmdb": "https://www.themoviedb.org/movie/15362?language=fr-FR"
-    },
-    {
-     "id": "tt1259014",
-     "type": "movie",
-     "name": "Mesrine : L'Instinct de mort",
-     "description": "Rôle : Jacques Mesrine. De retour de la guerre d'Algérie, Jacques Mesrine refuse le travail que lui propose son père. Avec un ami d'enfance, il commence sa carrière de voyou auprès de Guido, le parrain local.",
-     "year": "2008",
-     "famille": "thriller",
-     "genres": [
-      "Action",
-      "Policier",
-      "Drame",
-      "Thriller"
-     ],
-     "date": "2008-10-22",
-     "role": "Jacques Mesrine",
-     "tmdb": "https://www.themoviedb.org/movie/13635?language=fr-FR"
     }
    ],
    "series": [
@@ -2772,7 +2767,7 @@
   {
    "nom": "Léa Seydoux",
    "tmdb": 121529,
-   "photo": "https://image.tmdb.org/t/p/w500/7JAUieStGsHZAy6ed2WuFy4CJjm.jpg",
+   "photo": "https://image.tmdb.org/t/p/w500/4q6xqqWLLleQrFjeqeYYV8B0fwE.jpg",
    "sourcePhoto": "TMDB",
    "naissance": "1985-07-01",
    "lieu": "Passy, Paris, France",
@@ -2796,7 +2791,7 @@
     {
      "id": "tt32359586",
      "type": "movie",
-     "name": "L’inconnue",
+     "name": "L'Inconnue",
      "description": "Rôle : Eva Helsinger / David Zimmerman. David Zimmerman a bientôt 40 ans, il est photographe mais personne ne le sait. Alors qu'il ne sort presque jamais de chez lui, des amis le traînent dans une fête insensée.",
      "year": "2026",
      "famille": "thriller",
@@ -9849,6 +9844,20 @@
    ],
    "series": [
     {
+     "id": "tt38688809",
+     "type": "series",
+     "name": "La Comtesse de Monte-Cristo",
+     "description": "Rôle : Gérard de Villefort. Marseille, 1815. Mercédès Herrera est prête à tout pour l’homme qu’elle aime, Edmond Dantès, un marin promis à un avenir brillant. Mais leur bonheur est cruellement brisé par une trahison impitoyable.",
+     "year": "2026",
+     "famille": "drame",
+     "genres": [
+      "Drame"
+     ],
+     "date": "2026-11-16",
+     "role": "Gérard de Villefort",
+     "tmdb": "https://www.themoviedb.org/tv/271338?language=fr-FR"
+    },
+    {
      "id": "tt36220217",
      "type": "series",
      "name": "Belphégor",
@@ -10760,6 +10769,20 @@
    "bio": "Vincent Lindon est un acteur, réalisateur et scénariste français, né le 15 juillet 1959 à Boulogne-Billancourt.\n\nIl a notamment été récompensé par le prix d'interprétation au Festival de Cannes 2015 et par le César du meilleur acteur en 2016 pour son rôle dans le film La Loi du marché (2015).",
    "films": [
     {
+     "id": "tt41802342",
+     "type": "movie",
+     "name": "Un bon petit soldat",
+     "description": "Rôle : Arnaud Boronat. Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entrepr…",
+     "year": "2026",
+     "famille": "drame",
+     "genres": [
+      "Drame"
+     ],
+     "date": "2026-11-25",
+     "role": "Arnaud Boronat",
+     "tmdb": "https://www.themoviedb.org/movie/1430815?language=fr-FR"
+    },
+    {
      "id": "tt35518109",
      "type": "movie",
      "name": "Les Misérables",
@@ -11334,20 +11357,6 @@
      "date": "2004-11-10",
      "role": "Christophe",
      "tmdb": "https://www.themoviedb.org/movie/40225?language=fr-FR"
-    },
-    {
-     "id": "tt0383995",
-     "type": "movie",
-     "name": "Les Clefs de bagnole",
-     "description": "Rôle : Actor Refusing to Film with Laurent. Qui pensait que perdre des clefs de bagnole pouvait mener aussi loin ? Attention, l'aventure est au coin de la rue...",
-     "year": "2003",
-     "famille": "comedie",
-     "genres": [
-      "Comédie"
-     ],
-     "date": "2003-12-10",
-     "role": "Actor Refusing to Film with Laurent",
-     "tmdb": "https://www.themoviedb.org/movie/16930?language=fr-FR"
     }
    ],
    "series": [
@@ -15009,6 +15018,20 @@
    "bio": "Robert Luchini, dit Fabrice Luchini, né le 1e rnovembre 1951 dans le 9e arrondissement de Paris, est un acteur français.  Nommé onze fois aux César, Fabrice Luchini est lauréat du César du meilleur acteur dans un second rôle en 1994 pour son rôle dans Tout ça… pour ça! de Claude Lelouch.\n\nRobert Luchini naît le 1er novembre 1951 dans le 9e arrondissement de Paris.",
    "films": [
     {
+     "id": "tt38970702",
+     "type": "movie",
+     "name": "Demain, je tombe amoureux",
+     "description": "Rôle : Émile. Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences.",
+     "year": "2026",
+     "famille": "comedie",
+     "genres": [
+      "Comédie"
+     ],
+     "date": "2026-11-25",
+     "role": "Émile",
+     "tmdb": "https://www.themoviedb.org/movie/1306291?language=fr-FR"
+    },
+    {
      "id": "tt39149806",
      "type": "movie",
      "name": "Victor comme tout le monde",
@@ -15590,22 +15613,6 @@
      "date": "1996-08-28",
      "role": "Fabio Lini",
      "tmdb": "https://www.themoviedb.org/movie/76390?language=fr-FR"
-    },
-    {
-     "id": "tt0115638",
-     "type": "movie",
-     "name": "Beaumarchais, l'insolent",
-     "description": "Rôle : Pierre-Augustin Caron de Beaumarchais. Quand on pense à Beaumarchais on pense au Barbier de Séville et au Mariage de Figaro. Mais qui était en réalité Pierre-Augustin Caron de Beaumarchais?",
-     "year": "1996",
-     "famille": "drame",
-     "genres": [
-      "Aventure",
-      "Romance",
-      "Historique"
-     ],
-     "date": "1996-03-20",
-     "role": "Pierre-Augustin Caron de Beaumarchais",
-     "tmdb": "https://www.themoviedb.org/movie/68023?language=fr-FR"
     }
    ],
    "series": [
@@ -16551,6 +16558,10 @@
   "movie:460793": "tt5452780",
   "movie:326359": "tt4007502",
   "movie:109445": "tt2294629",
-  "tv:85768": "tt0174379"
+  "tv:85768": "tt0174379",
+  "movie:1480665": "tt37267166",
+  "tv:271338": "tt38688809",
+  "movie:1430815": "tt41802342",
+  "movie:1306291": "tt38970702"
  }
 }
