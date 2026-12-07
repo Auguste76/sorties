@@ -1,5 +1,5 @@
 {
- "majLe": "30/11/2026",
+ "majLe": "07/12/2026",
  "acteurs": [
   {
    "nom": "Omar Sy",
@@ -4905,6 +4905,20 @@
    "bio": "Catherine Dorléac, dite Catherine Deneuve, est une actrice française, née le 22 octobre 1943 à Paris.\n\nElle est la fille de l'acteur Maurice Dorléac et de l'actrice Renée Deneuve (dite Renée Simonot), et la sœur des actrices Françoise et Sylvie Dorléac.\n\nConsidérée comme l'une des plus grandes actrices françaises de sa génération et de la seconde partie du xxe siècle, elle est l'égérie de réalisateurs comme Jacques D…",
    "films": [
     {
+     "id": "tt41593493",
+     "type": "movie",
+     "name": "Avedon",
+     "description": "Rôle : Archive footage. Les photographies de Richard Avedon ne se contentaient pas de refléter la culture, elles l'ont façonnée et continuent de le faire.",
+     "year": "2026",
+     "famille": "drame",
+     "genres": [
+      "Documentaire"
+     ],
+     "date": "2026-11-06",
+     "role": "Archive footage",
+     "tmdb": "https://www.themoviedb.org/movie/1666787?language=fr-FR"
+    },
+    {
      "id": "tt37020296",
      "type": "movie",
      "name": "Gentle Monster",
@@ -5474,20 +5488,6 @@
      "date": "2009-02-25",
      "role": "Vivianne",
      "tmdb": "https://www.themoviedb.org/movie/15439?language=fr-FR"
-    },
-    {
-     "id": "tt1213922",
-     "type": "movie",
-     "name": "Mes stars et moi",
-     "description": "Rôle : Solange Duvivier. Passionné par les actrices, Robert est sans doute le fan le plus collant du cinéma français.",
-     "year": "2008",
-     "famille": "comedie",
-     "genres": [
-      "Comédie"
-     ],
-     "date": "2008-10-29",
-     "role": "Solange Duvivier",
-     "tmdb": "https://www.themoviedb.org/movie/15438?language=fr-FR"
     }
    ],
    "series": [
@@ -10011,7 +10011,8 @@
      "famille": "thriller",
      "genres": [
       "Policier",
-      "Drame"
+      "Drame",
+      "Guerre"
      ],
      "date": "2016-02-08",
      "role": "Philippe Rickwaert",
@@ -11926,6 +11927,22 @@
    "bio": "Il est un acteur, réalisateur et scénariste français. Il reçoit le César du meilleur espoir masculin en 2006 pour Les Amants réguliers et est nommé quatre fois au César du meilleur acteur dans un second rôle, en 2015, 2016, 2020 et 2021. Il est surtout connu pour son rôle principal dans \"The Dreamers\" (les innocents) réalisé par Bernardo Bertolucci.",
    "films": [
     {
+     "id": "tt37341481",
+     "type": "movie",
+     "name": "Les Cœurs affamés",
+     "description": "Rôle : Matteo. À Oslo, Thea et Matteo attendent la naissance de leur bébé. Pendant ce temps, à Mumbai, Carlo demande Greta en mariage en public.",
+     "year": "2026",
+     "famille": "comedie",
+     "genres": [
+      "Comédie",
+      "Drame",
+      "Romance"
+     ],
+     "date": "2026-12-03",
+     "role": "Matteo",
+     "tmdb": "https://www.themoviedb.org/movie/1499546?language=fr-FR"
+    },
+    {
      "id": "tt36842933",
      "type": "movie",
      "name": "Juste une illusion",
@@ -12518,21 +12535,6 @@
      "date": "2013-10-30",
      "role": "Nathan",
      "tmdb": "https://www.themoviedb.org/movie/197089?language=fr-FR"
-    },
-    {
-     "id": "tt2434800",
-     "type": "movie",
-     "name": "Les Coquillettes",
-     "description": "Rôle : Louis Garrel. Le cinéma, ce n'est pas toujours tapis rouge et petits fours. Parfois, c'est seulement \"Coquillettes\" !",
-     "year": "2013",
-     "famille": "comedie",
-     "genres": [
-      "Comédie",
-      "Drame"
-     ],
-     "date": "2013-03-20",
-     "role": "Louis Garrel",
-     "tmdb": "https://www.themoviedb.org/movie/175606?language=fr-FR"
     }
    ],
    "series": [
@@ -16562,6 +16564,8 @@
   "movie:1480665": "tt37267166",
   "tv:271338": "tt38688809",
   "movie:1430815": "tt41802342",
-  "movie:1306291": "tt38970702"
+  "movie:1306291": "tt38970702",
+  "movie:1666787": "tt41593493",
+  "movie:1499546": "tt37341481"
  }
 }

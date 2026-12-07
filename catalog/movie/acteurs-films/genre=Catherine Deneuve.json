@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt41593493",
+      "type": "movie",
+      "name": "Avedon",
+      "poster": "https://images.metahub.space/poster/medium/tt41593493/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt41593493/img",
+      "description": "Rôle : Archive footage. Les photographies de Richard Avedon ne se contentaient pas de refléter la culture, elles l'ont façonnée et continuent de le faire.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentaire"
+      ]
+    },
+    {
       "id": "tt37020296",
       "type": "movie",
       "name": "Gentle Monster",
@@ -528,19 +541,6 @@
       "background": "https://images.metahub.space/background/medium/tt1302555/img",
       "description": "Rôle : Vivianne. À 35 ans, toujours puceau, Cyprien est un garçon timide et mal dans sa peau dont la vie n'a rien à voir avec celle des mannequins qui peuplent les pages de Dress Code, le magazine de mode pour lequel il travaille comme r…",
       "releaseInfo": "2009",
-      "genres": [
-        "Comédie"
-      ]
-    },
-    {
-      "id": "tt1213922",
-      "type": "movie",
-      "name": "Mes stars et moi",
-      "poster": "https://images.metahub.space/poster/medium/tt1213922/img",
-      "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt1213922/img",
-      "description": "Rôle : Solange Duvivier. Passionné par les actrices, Robert est sans doute le fan le plus collant du cinéma français.",
-      "releaseInfo": "2008",
       "genres": [
         "Comédie"
       ]

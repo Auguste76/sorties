@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt37341481",
+      "type": "movie",
+      "name": "Les Cœurs affamés",
+      "poster": "https://images.metahub.space/poster/medium/tt37341481/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt37341481/img",
+      "description": "Rôle : Matteo. À Oslo, Thea et Matteo attendent la naissance de leur bébé. Pendant ce temps, à Mumbai, Carlo demande Greta en mariage en public.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Romance"
+      ]
+    },
+    {
       "id": "tt37267166",
       "type": "movie",
       "name": "Quasimodo, l'âme de Paris",
@@ -37,6 +52,19 @@
       "releaseInfo": "2026",
       "genres": [
         "Comédie"
+      ]
+    },
+    {
+      "id": "tt41593493",
+      "type": "movie",
+      "name": "Avedon",
+      "poster": "https://images.metahub.space/poster/medium/tt41593493/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt41593493/img",
+      "description": "Rôle : Archive footage. Les photographies de Richard Avedon ne se contentaient pas de refléter la culture, elles l'ont façonnée et continuent de le faire.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentaire"
       ]
     },
     {
@@ -808,33 +836,6 @@
       "genres": [
         "Drame",
         "Fantastique"
-      ]
-    },
-    {
-      "id": "tt30826062",
-      "type": "movie",
-      "name": "Dis-moi juste que tu m'aimes",
-      "poster": "https://images.metahub.space/poster/medium/tt30826062/img",
-      "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt30826062/img",
-      "description": "Rôle : Julien. Au bout de quinze ans de mariage, une crise met à l’épreuve l’union de Julien et Marie.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Drame",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt35300972",
-      "type": "movie",
-      "name": "Lune de miel avec ma mère",
-      "poster": "https://images.metahub.space/poster/medium/tt35300972/img",
-      "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt35300972/img",
-      "description": "Rôle : Michel. Largué devant l'autel par sa fiancée partie retrouver son ex, un jeune homme n'a pas vraiment d'autre choix que d'emmener sa propre mère en lune de miel romantique.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Comédie"
       ]
     }
   ]
